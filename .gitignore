@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+*.key
+*.pem
+wallet.json
+transcripts.tar.gz
+state/
+.DS_Store
+__pycache__/
+*.pyc
